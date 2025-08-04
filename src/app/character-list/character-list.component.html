@@ -1,0 +1,10 @@
+<table class="table table-striped">
+  <thead>
+    <tr><th>Name</th></tr>
+  </thead>
+  <tbody>
+    <tr *ngFor="let character of filteredCharacters" (click)="viewDetails(character.url)" style="cursor:pointer">
+      <td>{{ character.name }}</td>
+    </tr>
+  </tbody>
+</table>

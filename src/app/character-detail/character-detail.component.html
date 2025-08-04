@@ -1,0 +1,6 @@
+<div *ngIf="character">
+  <h2>{{ character.name }}</h2>
+  <p><strong>Species:</strong> {{ character.species }}</p>
+  <p><strong>Movies:</strong> {{ character.movies.join(', ') }}</p>
+  <p><strong>Spaceships:</strong> {{ character.spaceships.length ? character.spaceships.join(', ') : 'None' }}</p>
+</div>

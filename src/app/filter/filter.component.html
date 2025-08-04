@@ -1,0 +1,39 @@
+<div class="filters">
+  <form>
+    <div class="card">
+      <div class="card-body">
+        <div class="col-sm-3">
+          <div class="form-group">
+            <label>Movie: </label>
+            <input [(ngModel)]="movie" class="form-control" [ngModelOptions]="{standalone: true}"
+              placeholder="e.g., A New Hope" />
+          </div>
+        </div>
+        <div class="col-sm-3">
+          <div class="form-group">
+            <label>Species: </label>
+            <input [(ngModel)]="species" class="form-control" [ngModelOptions]="{standalone: true}" placeholder="e.g., Human" />
+          </div>
+        </div>
+        <div class="col-sm-3">
+          <div class="form-group">
+            <label>Birth Start:</label>
+            <input type="number" [(ngModel)]="birthStart" class="form-control" [ngModelOptions]="{standalone: true}" />
+          </div>
+        </div>
+        <div class="col-sm-3">
+          <div class="form-group">
+            <label>Birth End: </label>
+            <input type="number" [(ngModel)]="birthEnd" class="form-control" [ngModelOptions]="{standalone: true}" />
+          </div>
+        </div>
+      </div>
+   
+    <div class="card-footer">
+      <button type="submit" class="btn btn-primary" (click)="apply()"><i class="fa fa-paper-plane"></i>Apply Filters</button>
+    </div> </div>
+
+  </form>
+
+
+</div>
